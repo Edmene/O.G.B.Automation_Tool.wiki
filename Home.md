@@ -29,4 +29,4 @@
 </ul>
 
 <h2>Warning</h2>
-<p>Voglperf isn't working right now due to a steam update, this is reported in the following GitHub [issue](https://github.com/ValveSoftware/voglperf/issues/31).</p>
+<p>Voglperf isn't working right now due to a steam update, this is reported in the following GitHub <a href="https://github.com/ValveSoftware/voglperf/issues/31" target="new">issue</a>.</p>
