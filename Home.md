@@ -27,3 +27,6 @@
  <h4>Windows specific:</h4>
  <li>Fraps</li>
 </ul>
+
+<h2>Warning</h2>
+<p>Voglperf isn't working right now due to a steam update, this is reported in the following GitHub [issue](https://github.com/ValveSoftware/voglperf/issues/31).</p>
